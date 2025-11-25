@@ -1,0 +1,58 @@
+[
+    {
+        "matkul": "Algoritma dan Struktur Data",
+        "hari": "senin",
+        "jam": "08.45-10.25",
+        "ruangan": "F4.10",
+        "dosen": "Putra Pandu Adikara, S.Kom., M.Kom.",
+        "sks": "3"
+    },
+    {
+        "matkul": "Pemrograman SQL",
+        "hari": "senin",
+        "jam": "10.30-12.10",
+        "ruangan": "F3.6",
+        "dosen": "Ir. Agus Wahyu Widodo, S.T., M.Cs.",
+        "sks": "3"
+    },
+    {
+        "matkul": "Pengembangan Aplikasi Web",
+        "hari": "senin",
+        "jam": "12.30-15.00",
+        "ruangan": "F3.6",
+        "dosen": "Rizal Setya Perdana, S.Kom., M.Kom.",
+        "sks": "4"
+    },
+    {
+        "matkul": "Dasar Pengembangan Sistem Informasi",
+        "hari": "selasa",
+        "jam": "08.45-10.25",
+        "ruangan": "F3.18",
+        "dosen": "Ir. Issa Arwani, S.Kom., M.Kom.",
+        "sks": "3"
+    },
+    {
+        "matkul": "Tata Kelola Teknologi Informasi",
+        "hari": "rabu",
+        "jam": "07.00-09.30",
+        "ruangan": "F3.7",
+        "dosen": "Riswan Septriayadi Sianturi, S.Si., M.Sc., Ph.D.",
+        "sks": "3"
+    },
+    {
+        "matkul": "Jaringan Komputer",
+        "hari": "rabu",
+        "jam": "09.35-12.05",
+        "ruangan": "F3.5",
+        "dosen": "Aswin Suharsono, S.T., M.T.",
+        "sks": "4"
+    },
+    {
+        "matkul": "Kewirausahaan",
+        "hari": "kamis",
+        "jam": "12.30-14.10",
+        "ruangan": "F3.1",
+        "dosen": "Harry Soekotjo Dachlan",
+        "sks": "2"
+    }
+]

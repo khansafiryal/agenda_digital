@@ -1,0 +1,26 @@
+[
+    {
+        "nama": "Membuat database perpustakaan",
+        "matkul": "Pemrograman SQL",
+        "deadline": "2025-09-22T23:59",
+        "status": false
+    },
+    {
+        "nama": "Merangkum BAB 2",
+        "matkul": "Tata Kelola Teknologi Informasi",
+        "deadline": "2025-09-23T23:59",
+        "status": false
+    },
+    {
+        "nama": "Latihan dan Tugas Double Linked List",
+        "matkul": "Algoritma dan Struktur Data",
+        "deadline": "2025-09-24T23:59",
+        "status": false
+    },
+    {
+        "nama": "Membuat database akademik",
+        "matkul": "Pemrograman SQL",
+        "deadline": "2025-09-25T23:59",
+        "status": false
+    }
+]

@@ -1,0 +1,78 @@
+/* Reset dan body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #d8e6ff, #e8ddff);
+    margin: 20px;
+    color: #333;
+}
+
+/* Navbar */
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+}
+
+/* Table umum */
+table {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table th, .table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table-primary {
+    background-color: #cfe2ff !important;
+}
+
+.table-danger {
+    background-color: #f8d7da !important;
+}
+
+.table-success {
+    background-color: #d1e7dd !important;
+}
+
+/* Form */
+.form-control-sm {
+    font-size: 0.85rem;
+}
+
+/* Card / form container */
+.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+.shadow {
+    box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,.075)!important;
+}
+
+.rounded {
+    border-radius: .25rem !important;
+}
+
+/* Alert tugas mendekati deadline */
+.alert-danger {
+    background-color: #f8d7da !important;
+    color: #842029 !important;
+    border-color: #f5c2c7 !important;
+}
+
+.alert-heading {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Heading rapat */
+h3, h2 {
+    margin-bottom: 1rem;
+}
+
+/* Spasi judul jadwal */
+#judul-jadwal {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0;
+    padding-bottom: 0;
+}
